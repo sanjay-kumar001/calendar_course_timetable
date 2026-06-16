@@ -1,0 +1,30 @@
+{{#period}}
+	<div class="period-card shadow rounded text-center">
+	   <div class="period-card-header">{{timeslot}}</div>
+	  <ul class="list-group list-group-flush">
+	    <li class="list-group-item">
+			<a href="{{courseviewurl}}"><i class="icon fa fa-book fa-fw" aria-hidden="true"></i>{{shortname}}</a>
+	    </li>
+	    <li class="list-group-item">
+		{{#teacher}}
+			{{#pix}} i/user, core, {{/pix}}{{teacher}}
+		{{/teacher}}
+	    </li>
+	    <li class="list-group-item">
+			{{#location}}
+				<span class="pull-left">{{#pix}} i/location, core, {{/pix}}{{location}}</span>
+			{{/location}}
+			{{#nextcloudurl}}
+			        <span class="pull-center"><a href="{{nextcloudurl}}"  target="_blank">
+					<img src="{{nextcloudicon}}"  alt="NC">
+				</a></span>
+			{{/nextcloudurl}}
+			{{#bbburl}}
+			        <span class="pull-right"><a href="{{bbburl}}">
+					<img src="{{baseurl}}pix/bbb.svg"  alt="BBB">
+				</a></span>
+			{{/bbburl}}
+	    </li>
+	  </ul>
+	</div>
+{{/period}}

@@ -1,0 +1,16 @@
+<div class="container timetable">
+  <ul class="nav nav-tabs" role="tablist" id="timetable-nav-tabs">
+	{{#timetable}}
+	    <li class="nav-item">
+		<a class="nav-link" data-toggle="tab" href="#timetable-{{weekday}}" role="tab">
+			{{weekday}} <span class="beneath-text">{{shortdate}}</span>
+		</a>
+	    </li>
+	{{/timetable}}
+  </ul>
+  <br>
+  <div class="tab-content" id="timetable-tab-content">
+	{{> block_calendar_course_timetable/calendar_course_timetable_day }}
+  </div>
+</div>
+
